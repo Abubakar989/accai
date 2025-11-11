@@ -1,0 +1,53 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Dependency directories (vendor usually not needed in modern Go)
+vendor/
+
+# Build directories
+bin/
+build/
+dist/
+
+# Logs
+*.log
+
+# Temporary or cache files
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Docker
+.env
+docker-compose.override.yml
+
+# Local dev data
+data/
+tmp/
+uploads/
+
+# MongoDB local data (if running locally)
+mongo-data/
